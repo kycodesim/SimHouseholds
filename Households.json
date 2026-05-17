@@ -1,0 +1,53 @@
+[
+    {
+        "FamilyName": "The Rhodes",
+        "Members": [
+            {
+                "Name" : "Martha",
+                "Age" : 42,
+                "Sex" : "F",
+                "Hunger" : 20,
+                "HairColor" : "Brown",
+                "Money" : 3049.64
+            },
+            {
+                "Name" : "Henry",
+                "Age" : 45,
+                "Sex" : "M",
+                "Hunger" : 80,
+                "HairColor" : "Brown",
+                "Money" : 1321.95
+            },
+            {
+                "Name" : "Ben",
+                "Age" : 15,
+                "Sex" : "M",
+                "Hunger" : 60,
+                "HairColor" : "Brown",
+                "Money" : 10
+            }
+        ]
+    },
+
+    {
+    "FamilyName": "The Whites",
+        "Members": [
+            {
+                "Name" : "Julie",
+                "Age" : 21,
+                "Sex" : "F",
+                "Hunger" : 10,
+                "HairColor" : "Black",
+                "Money" : 284.26
+            },
+            {
+                "Name" : "Maxwell",
+                "Age" : 24,
+                "Sex" : "M",
+                "Hunger" : 68,
+                "HairColor" : "Blonde",
+                "Money" : 1028.10
+            }
+        ]
+    }
+]

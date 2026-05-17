@@ -1,0 +1,17 @@
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.csproj.AssemblyReference.cache
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.AssemblyInfoInputs.cache
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.AssemblyInfo.cs
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.csproj.CoreCompileInputs.cache
+C:\Users\pupsr\Documents\Projects\SimHouseholds\bin\Debug\net10.0\SimHouseholds.exe
+C:\Users\pupsr\Documents\Projects\SimHouseholds\bin\Debug\net10.0\SimHouseholds.deps.json
+C:\Users\pupsr\Documents\Projects\SimHouseholds\bin\Debug\net10.0\SimHouseholds.runtimeconfig.json
+C:\Users\pupsr\Documents\Projects\SimHouseholds\bin\Debug\net10.0\SimHouseholds.dll
+C:\Users\pupsr\Documents\Projects\SimHouseholds\bin\Debug\net10.0\SimHouseholds.pdb
+C:\Users\pupsr\Documents\Projects\SimHouseholds\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouse.917A1EBE.Up2Date
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.dll
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\refint\SimHouseholds.dll
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.pdb
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\SimHouseholds.genruntimeconfig.cache
+C:\Users\pupsr\Documents\Projects\SimHouseholds\obj\Debug\net10.0\ref\SimHouseholds.dll
